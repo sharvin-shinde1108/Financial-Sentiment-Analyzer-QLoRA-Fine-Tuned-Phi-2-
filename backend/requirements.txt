@@ -1,0 +1,17 @@
+# FastAPI Backend Requirements
+# Compatible with Python 3.13
+
+# Web Framework (use latest for Python 3.13 compatibility)
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0  # ASGI server with websocket and performance features
+pydantic>=2.10.0  # Data validation
+
+# Machine Learning & Model Loading (tested on Colab)
+transformers>=4.40.0  # Use 4.x for compatibility with newer huggingface-hub
+torch>=2.0.0  # PyTorch (CPU version - for GPU, install separately)
+accelerate>=1.0.0
+peft>=0.10.0
+bitsandbytes>=0.40.0  # 4-bit quantization (optional for inference)
+
+# Utilities
+python-dotenv>=1.0.0  # Environment variable management
